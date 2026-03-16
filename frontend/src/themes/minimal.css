@@ -1,0 +1,49 @@
+/* ===== Minimal / Clean Theme ===== */
+[data-theme="minimal"] {
+  --bg-primary: #fafafa;
+  --bg-secondary: #f4f4f5;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8f8f8;
+  --bg-input: #f4f4f5;
+  --bg-input-focus: #e4e4e7;
+  --bg-btn-primary: linear-gradient(135deg, #18181b, #3f3f46);
+  --bg-btn-secondary: #f4f4f5;
+  --bg-tag: #e4e4e7;
+
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-muted: #a1a1aa;
+  --text-accent: #18181b;
+  --text-success: #16a34a;
+  --text-danger: #dc2626;
+  --text-warning: #d97706;
+
+  --border-color: #e4e4e7;
+  --border-focus: #18181b;
+  --border-radius-sm: 4px;
+  --border-radius-md: 6px;
+  --border-radius-lg: 8px;
+  --border-radius-xl: 12px;
+
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
+  --shadow-btn: 0 2px 8px rgba(0,0,0,0.15);
+  --shadow-glow: none;
+
+  --glass-backdrop: none;
+
+  --gradient-hero: linear-gradient(180deg, #fafafa 0%, #f4f4f5 100%);
+  --gradient-accent: linear-gradient(135deg, #18181b, #3f3f46);
+  --gradient-success: linear-gradient(135deg, #16a34a, #22c55e);
+  --gradient-card-border: none;
+
+  --font-display: 'Inter', 'Helvetica Neue', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --chart-color-1: #18181b;
+  --chart-color-2: #52525b;
+  --chart-color-3: #16a34a;
+  --chart-color-4: #d97706;
+  --chart-color-5: #dc2626;
+  --chart-grid: rgba(0, 0, 0, 0.06);
+  --chart-bg: #ffffff;
+}

@@ -1,0 +1,49 @@
+/* ===== Kawaii / Cute Theme ===== */
+[data-theme="kawaii"] {
+  --bg-primary: #fff0f7;
+  --bg-secondary: #ffe4f0;
+  --bg-card: rgba(255, 255, 255, 0.85);
+  --bg-card-hover: rgba(255, 255, 255, 0.95);
+  --bg-input: rgba(255, 192, 219, 0.2);
+  --bg-input-focus: rgba(255, 192, 219, 0.35);
+  --bg-btn-primary: linear-gradient(135deg, #f472b6, #ec4899);
+  --bg-btn-secondary: rgba(244, 114, 182, 0.15);
+  --bg-tag: rgba(244, 114, 182, 0.2);
+
+  --text-primary: #4a1942;
+  --text-secondary: #9d4e8c;
+  --text-muted: #c084b8;
+  --text-accent: #ec4899;
+  --text-success: #10b981;
+  --text-danger: #ef4444;
+  --text-warning: #f59e0b;
+
+  --border-color: rgba(244, 114, 182, 0.3);
+  --border-focus: #ec4899;
+  --border-radius-sm: 12px;
+  --border-radius-md: 18px;
+  --border-radius-lg: 24px;
+  --border-radius-xl: 32px;
+
+  --shadow-card: 0 8px 32px rgba(236, 72, 153, 0.15), 0 2px 8px rgba(236, 72, 153, 0.1);
+  --shadow-btn: 0 4px 20px rgba(236, 72, 153, 0.45);
+  --shadow-glow: 0 0 40px rgba(244, 114, 182, 0.2);
+
+  --glass-backdrop: blur(16px) saturate(1.8);
+
+  --gradient-hero: linear-gradient(135deg, #fff0f7 0%, #fce7f3 50%, #fdf2f8 100%);
+  --gradient-accent: linear-gradient(135deg, #f472b6, #ec4899);
+  --gradient-success: linear-gradient(135deg, #34d399, #10b981);
+  --gradient-card-border: linear-gradient(135deg, rgba(244,114,182,0.4), rgba(236,72,153,0.1));
+
+  --font-display: 'Nunito', 'Rounded Mplus 1c', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --chart-color-1: #f472b6;
+  --chart-color-2: #a78bfa;
+  --chart-color-3: #34d399;
+  --chart-color-4: #fbbf24;
+  --chart-color-5: #f87171;
+  --chart-grid: rgba(244, 114, 182, 0.15);
+  --chart-bg: rgba(255, 240, 247, 0.7);
+}

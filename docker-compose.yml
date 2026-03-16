@@ -1,0 +1,14 @@
+services:
+  # ─── App: Node.js backend + built frontend ────────────────────────────────
+  # Nginx is managed externally — just proxy to port 3000
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: snowball-forward
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+    ports:
+      - "3000:3000"
